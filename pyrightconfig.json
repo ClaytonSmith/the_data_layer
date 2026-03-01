@@ -1,0 +1,10 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.14",
+  "extraPaths": [
+    "packages/core/src",
+    "packages/api/src",
+    "packages/pipeline/src"
+  ]
+}
