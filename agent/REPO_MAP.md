@@ -6,5 +6,5 @@
 - `packages/core/src/core/db/migrations`: Alembic configuration + versions
 - `docker-compose.yml`: local Postgres
 - `alembic.ini`: Alembic settings
-- `justfile`: canonical commands
+- `Makefile`: canonical commands
 - `.github/workflows/ci.yml`: CI pipeline

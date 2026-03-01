@@ -236,7 +236,8 @@ Create:
 
 ## 8) Canonical commands (single source of truth)
 
-Add a `justfile` or `Makefile` with these targets (Codex may create file directly):
+Add a `justfile` or `Makefile` with these targets (Codex may create file directly).
+If using a Makefile, it is acceptable to rename `api`/`dagster` to clearer names like `test-api`/`test-dagster` as long as the commands are documented in `agent/COMMANDS.md`.
 
 - `setup`: `uv sync`
 - `fmt`: `uv run ruff format .`
